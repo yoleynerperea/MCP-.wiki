@@ -1,5 +1,6 @@
 # Introducción
-
+**Claudia Liliana Alarcón Murcia - Yoleyner Perea Mosquera**  
+  
 El objetivo de este proyecto es construir una aplicación que utilice un servidor MCP (Multi Command Protocol) como interfaz para gestionar las operaciones CRUD (Crear, Leer, Actualizar y Eliminar) sobre una base de datos de productos de una tienda, tomando como ejemplo el contexto de una tienda de electrónica.
 
 La aplicación busca integrar la comunicación entre el cliente y el servidor mediante el protocolo MCP, permitiendo un control eficiente de los datos almacenados en la base de productos.  
@@ -16,4 +17,19 @@ La aplicación busca integrar la comunicación entre el cliente y el servidor me
 
 Esta documentación describe los componentes principales del proyecto, su arquitectura y las funcionalidades desarrolladas.
 
-<img width="1239" height="427" alt="Imagen7" src="https://github.com/user-attachments/assets/dfc4e387-8201-4a0c-b442-a9db6be3a0bc" />
+<img width="1116" height="386" alt="Imagen8" src="https://github.com/user-attachments/assets/a238d74f-c430-48c1-9a03-be940a771cc2" />
+
+<br>
+
+## Flujo General del Sistema
+
+1. El cliente envía un comando (por ejemplo, `crear producto` o `eliminar producto`) al servidor MCP.
+2. El servidor MCP, implementado con FastMCP, procesa la solicitud y ejecuta la operación correspondiente.
+3. El servidor se comunica con la base de datos SQLite, donde se guardan los registros de productos.
+4. Finalmente, el servidor envía la respuesta al cliente con el resultado de la operación.
+
+<br>
+
+
+
+
