@@ -1,0 +1,1 @@
+Elimitar página obsoleta
